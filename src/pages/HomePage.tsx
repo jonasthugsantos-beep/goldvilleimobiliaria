@@ -518,7 +518,7 @@ export const HomePage: React.FC<HomePageProps> = ({ navigate, onOpenLeadModal })
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5">
-              <div className="rounded-xl overflow-hidden border border-[#C9A227]/25 bg-[#0B1220] aspect-square max-w-[460px] mx-auto flex items-center justify-center p-10 sm:p-14 shadow-lg">
+              <div className="rounded-xl overflow-hidden border border-[#C9A227]/25 bg-[#0B1220] aspect-square max-w-[460px] mx-auto flex items-center justify-center p-8 sm:p-12 shadow-lg">
                 <img
                   src={settings.logoUrl || GOLDVILLE_ASSETS.logo}
                   alt={settings.commercialName || 'Gold Ville Imóveis'}

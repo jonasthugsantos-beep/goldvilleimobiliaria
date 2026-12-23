@@ -189,7 +189,7 @@ export const VirtualAssistant: React.FC<{ onNavigate?: (route: string) => void }
             src={settings.logoUrl || GOLDVILLE_ASSETS.logo}
             alt="Gold Ville Imóveis"
             referrerPolicy="no-referrer"
-            className="w-10 h-10 rounded-full object-cover border border-[#C9A227]/40 shrink-0"
+            className="w-10 h-10 rounded-full object-contain p-0.5 bg-[#0B1220] border border-[#C9A227]/40 shrink-0"
           />
           <div className="hidden sm:flex flex-col text-left">
             <span className="text-xs font-semibold text-white">Sofia · Consultoria</span>
@@ -213,7 +213,7 @@ export const VirtualAssistant: React.FC<{ onNavigate?: (route: string) => void }
                   src={settings.logoUrl || GOLDVILLE_ASSETS.logo}
                   alt="Gold Ville"
                   referrerPolicy="no-referrer"
-                  className="w-9 h-9 rounded-md object-cover border border-[#C9A227]/40 shrink-0"
+                  className="w-9 h-9 object-contain shrink-0"
                 />
                 <div>
                   <span className="font-editorial text-sm font-bold text-white block">Sofia</span>

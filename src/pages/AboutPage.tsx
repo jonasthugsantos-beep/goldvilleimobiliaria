@@ -35,7 +35,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ navigate }) => {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-14">
         <div className="bg-white rounded-xl border border-slate-200 p-8 sm:p-10 grid grid-cols-1 md:grid-cols-12 gap-10 items-center shadow-sm">
           <div className="md:col-span-5 space-y-3">
-            <div className="rounded-xl overflow-hidden border border-[#C9A227]/25 bg-[#0B1220] aspect-square flex items-center justify-center p-8 sm:p-10 shadow-md">
+            <div className="rounded-xl overflow-hidden border border-[#C9A227]/25 bg-[#0B1220] aspect-square flex items-center justify-center p-6 sm:p-8 shadow-md">
               <img
                 src={settings.logoUrl || GOLDVILLE_ASSETS.logo}
                 alt={settings.commercialName || 'Gold Ville Imóveis'}
