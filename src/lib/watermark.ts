@@ -1,4 +1,4 @@
-import goldvilleLogoAsset from '../assets/images/goldville_logo_1798036424667.jpg';
+import goldvilleLogoAsset from '../assets/images/goldville_logo_mark.png';
 
 /**
  * High-precision watermark & visually-lossless compression engine.

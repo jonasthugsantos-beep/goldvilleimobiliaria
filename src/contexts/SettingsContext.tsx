@@ -182,7 +182,7 @@ export const SettingsProvider: React.FC<{ children: React.ReactNode }> = ({ chil
         };
         return { data: migratedData, migrated: true };
       }
-      const isOldLogo = !raw.logoUrl || raw.logoUrl.includes('3xMpQdvV') || raw.logoUrl.includes('skyline') || raw.logoUrl.includes('RhPjD53T');
+      const isOldLogo = !raw.logoUrl || raw.logoUrl.includes('3xMpQdvV') || raw.logoUrl.includes('skyline') || raw.logoUrl.includes('RhPjD53T') || raw.logoUrl.includes('goldville_logo_1798036424667');
       const resolvedLogo = isOldLogo ? GOLDVILLE_ASSETS.logo : raw.logoUrl;
       const isOldAvatar =
         !raw.avatarUrl ||

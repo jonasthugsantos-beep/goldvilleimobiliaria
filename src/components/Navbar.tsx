@@ -53,7 +53,9 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute, navigate }) => {
             src={settings.logoUrl || GOLDVILLE_ASSETS.logo}
             alt={settings.commercialName || 'Gold Ville Imóveis'}
             referrerPolicy="no-referrer"
-            className="h-9 w-9 rounded object-cover shrink-0 border border-[#C9A227]/35"
+            width={44}
+            height={44}
+            className="h-11 w-11 object-contain shrink-0"
           />
           <span className="font-editorial text-lg sm:text-xl font-bold tracking-wide text-white whitespace-nowrap shrink-0">
             {settings.commercialName || 'Gold Ville Imóveis'}

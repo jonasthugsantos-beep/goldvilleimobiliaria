@@ -30,7 +30,9 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
                 src={settings.logoUrl || GOLDVILLE_ASSETS.logo}
                 alt={settings.commercialName || 'Gold Ville Imóveis'}
                 referrerPolicy="no-referrer"
-                className="h-10 w-10 rounded object-cover border border-[#C9A227]/35"
+                width={48}
+                height={48}
+                className="h-12 w-12 object-contain shrink-0"
               />
               <span className="font-editorial text-lg font-bold tracking-wide text-white">
                 {settings.commercialName || 'Gold Ville Imóveis'}
