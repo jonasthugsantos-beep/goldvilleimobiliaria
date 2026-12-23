@@ -186,8 +186,8 @@ export const VirtualAssistant: React.FC<{ onNavigate?: (route: string) => void }
           title="Falar com Sofia — Gold Ville Imóveis"
         >
           <img
-            src={settings.logoUrl || GOLDVILLE_ASSETS.logo}
-            alt="Gold Ville Imóveis"
+            src={GOLDVILLE_ASSETS.sofiaAssistant}
+            alt="Sofia, consultora virtual da Gold Ville Imóveis"
             referrerPolicy="no-referrer"
             className="w-10 h-10 rounded-full object-cover border border-[#C9A227]/40 shrink-0"
           />
@@ -210,10 +210,10 @@ export const VirtualAssistant: React.FC<{ onNavigate?: (route: string) => void }
             <div className="bg-[#0B1220] text-white px-4 py-3.5 flex items-center justify-between border-b border-[#1E293B]">
               <div className="flex items-center gap-3">
                 <img
-                  src={settings.logoUrl || GOLDVILLE_ASSETS.logo}
-                  alt="Gold Ville"
+                  src={GOLDVILLE_ASSETS.sofiaAssistant}
+                  alt="Sofia, consultora virtual"
                   referrerPolicy="no-referrer"
-                  className="w-9 h-9 rounded-md object-cover border border-[#C9A227]/40 shrink-0"
+                  className="w-9 h-9 rounded-full object-cover border border-[#C9A227]/40 shrink-0"
                 />
                 <div>
                   <span className="font-editorial text-sm font-bold text-white block">Sofia</span>
