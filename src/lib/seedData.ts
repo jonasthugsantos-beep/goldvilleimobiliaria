@@ -1,5 +1,6 @@
 import { Property, Development, LandingPage, SiteSettings } from '../types';
 import goldvilleLogo from '../assets/images/goldville_logo_1798036424667.jpg';
+import sofiaAssistantPhoto from '../assets/images/sofia_assistant_robot.jpg';
 import heroLogisticsComplex from '../assets/images/hero_logistics_complex_1798036427109.jpg';
 import heroIndustrialWarehouse from '../assets/images/hero_industrial_warehouse_1798036426093.jpg';
 import propertyCorporateBuilding from '../assets/images/property_corporate_building_1798036428738.jpg';
@@ -11,6 +12,7 @@ export const GOLDVILLE_INSTAGRAM_URL =
 
 export const GOLDVILLE_ASSETS = {
   logo: goldvilleLogo,
+  sofiaAssistant: sofiaAssistantPhoto,
   logisticsComplex: heroLogisticsComplex,
   industrialWarehouse: heroIndustrialWarehouse,
   corporateBuilding: propertyCorporateBuilding,
